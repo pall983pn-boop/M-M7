@@ -1,0 +1,49 @@
+```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+.env.*
+.venv/
+venv/
+ENV/
+env.bak/
+.venv.bak/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.nib
+*~
+.DS_Store?
+._*
+.Spotlight-V100
+.Trash-*
+ehthumbs.db
+Thumbs.db
+```
